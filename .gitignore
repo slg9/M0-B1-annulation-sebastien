@@ -1,0 +1,12 @@
+# Environnement virtuel
+.venv/
+
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+
+# Cache de pytest
+.pytest_cache/
+
+# Logs de l'API (tâche 4)
+logs/
